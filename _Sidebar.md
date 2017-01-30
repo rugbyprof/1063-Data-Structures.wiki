@@ -1,3 +1,4 @@
-Sidebar
+Pages
+=====
 
-- Dot vs Arrow
+[-] Dot vs Arrow

@@ -1,0 +1,1 @@
+http://www.sanfoundry.com/c-tutorials-difference-using-dot-arrow-operator-accessing-structure-members/

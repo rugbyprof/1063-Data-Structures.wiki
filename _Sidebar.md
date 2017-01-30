@@ -1,4 +1,2 @@
-Pages
-=====
-
-[-] Dot vs Arrow
+**ADT**
+* [[Dot vs Arrow]]

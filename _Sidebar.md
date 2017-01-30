@@ -1,1 +1,3 @@
 Sidebar
+
+- Dot vs Arrow
